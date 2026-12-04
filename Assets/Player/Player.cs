@@ -68,15 +68,20 @@ public class Player : MonoBehaviour {
     }
 
     private void OnMove(InputAction.CallbackContext context) {
-        Debug.Log($"OnMove" + context);
         rawMovement = context.ReadValue<Vector2>();
     }
     private void OnShoot(InputAction.CallbackContext context) {
-        Debug.Log($"OnShoot" + context);
-
         if (GameState.Instance.playerMana > 20) {
             GameState.Instance.playerMana -= 20;
             Instantiate(shootPrefab, shootPosition.position, Quaternion.identity);
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision) {
+
+        if (collision.CompareTag("EnemyBullet")) {
+            Debug.Log("Damage");
+            GameState.Instance.playerHealth -= 30;
         }
     }
 }
