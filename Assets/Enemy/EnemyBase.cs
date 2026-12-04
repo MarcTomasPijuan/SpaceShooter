@@ -43,9 +43,7 @@ public abstract class EnemyBase : MonoBehaviour {
         if (collision.CompareTag("PlayerBullet")) {
             Debug.Log("Hit");
 
-            --GameState.Instance.enemiesOnScreen;
-            GameState.Instance.score += 50;
-
+            GameState.Instance.EnemyKilled();
             Destroy(collision.gameObject);
             Destroy(gameObject);
         }

@@ -5,6 +5,6 @@ public class UIManager : MonoBehaviour {
     [SerializeField] private TextMeshProUGUI score;
 
     private void Update() {
-        score.text = "Score:  " + GameState.Instance.score.ToString();
+        score.text = "Wave:  " + GameState.Instance.wave.ToString();
     }
 }
