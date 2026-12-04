@@ -6,7 +6,6 @@ public class GameState : MonoBehaviour {
     public int playerMana = 100;
     public int score = 0;
     public bool isGamePaused = false;
-
     public int enemiesOnScreen = 0;
 
     private void Awake() {
@@ -21,5 +20,13 @@ public class GameState : MonoBehaviour {
 
         playerHealth = 100;
         playerMana = 100;
+    }
+
+    public void ResetGame() {
+        playerHealth = 100;
+        playerMana = 100;
+        score = 0;
+        isGamePaused = false;
+        enemiesOnScreen = 0;
     }
 }

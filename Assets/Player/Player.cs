@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class Player : MonoBehaviour {
 
@@ -82,6 +83,9 @@ public class Player : MonoBehaviour {
         if (collision.CompareTag("EnemyBullet")) {
             Debug.Log("Damage");
             GameState.Instance.playerHealth -= 30;
+            if (GameState.Instance.playerHealth < 0) {
+                SceneManager.LoadScene("GameOver");
+            }
         }
     }
 }
