@@ -18,8 +18,7 @@ public class GameState : MonoBehaviour {
 
         DontDestroyOnLoad(gameObject);
 
-        playerHealth = 100;
-        playerMana = 100;
+        ResetGame();
     }
 
     public void ResetGame() {

@@ -44,6 +44,7 @@ public abstract class EnemyBase : MonoBehaviour {
             Debug.Log("Hit");
 
             --GameState.Instance.enemiesOnScreen;
+            GameState.Instance.score += 50;
 
             Destroy(collision.gameObject);
             Destroy(gameObject);
