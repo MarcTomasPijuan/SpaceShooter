@@ -13,6 +13,9 @@ public class Player : MonoBehaviour {
     [SerializeField] InputActionReference shoot;
     [SerializeField] InputActionReference bomb;
 
+    [Header("Mana")]
+    [SerializeField] float rechargeRate;
+
     private Vector2 rawMovement;
 
     private void OnEnable() {
@@ -42,7 +45,7 @@ public class Player : MonoBehaviour {
     private IEnumerator FillMana() {
         while (true) {
             GameState.Instance.playerMana = Mathf.Min(GameState.Instance.playerMana + 1, 100);
-            yield return new WaitForSeconds(0.1f);
+            yield return new WaitForSeconds(1 / rechargeRate);
         }
     }
 
