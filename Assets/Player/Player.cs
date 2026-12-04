@@ -1,7 +1,8 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class TwinBee : MonoBehaviour {
+public class Player : MonoBehaviour {
 
     [Header("Shoot")]
     [SerializeField] GameObject shootPrefab;
@@ -13,7 +14,6 @@ public class TwinBee : MonoBehaviour {
     [SerializeField] InputActionReference bomb;
 
     private Vector2 rawMovement;
-    private bool mustShoot;
 
     private void OnEnable() {
         move.action.Enable();
@@ -29,19 +29,20 @@ public class TwinBee : MonoBehaviour {
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
-
+        StartCoroutine(FillMana());
     }
-
     // Update is called once per frame
     void Update() {
         Vector3 newPosition = transform.position + (10f * Time.deltaTime * (Vector3)rawMovement);
         if (!IsOutsideCamera(newPosition)) {
             transform.position = newPosition;
         }
+    }
 
-        if (mustShoot) {
-            Instantiate(shootPrefab, shootPosition.position, Quaternion.identity);
-            mustShoot = false;
+    private IEnumerator FillMana() {
+        while (true) {
+            GameState.Instance.playerMana = Mathf.Min(GameState.Instance.playerMana + 1, 100);
+            yield return new WaitForSeconds(0.1f);
         }
     }
 
@@ -69,6 +70,10 @@ public class TwinBee : MonoBehaviour {
     }
     private void OnShoot(InputAction.CallbackContext context) {
         Debug.Log($"OnShoot" + context);
-        mustShoot = true;
+
+        if (GameState.Instance.playerMana > 20) {
+            GameState.Instance.playerMana -= 20;
+            Instantiate(shootPrefab, shootPosition.position, Quaternion.identity);
+        }
     }
 }

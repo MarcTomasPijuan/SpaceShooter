@@ -2,7 +2,8 @@ using UnityEngine;
 public class GameState : MonoBehaviour {
     public static GameState Instance { get; private set; }
 
-    public int playerHealth = 3;
+    public int playerHealth = 100;
+    public int playerMana = 100;
     public int score = 0;
     public bool isGamePaused = false;
 
@@ -17,5 +18,8 @@ public class GameState : MonoBehaviour {
         Instance = this;
 
         DontDestroyOnLoad(gameObject);
+
+        playerHealth = 100;
+        playerMana = 100;
     }
 }

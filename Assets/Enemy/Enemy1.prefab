@@ -133,8 +133,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8531143930881246784}
-  - component: {fileID: 9220750911194583009}
   - component: {fileID: 6792187716366230406}
+  - component: {fileID: 9220750911194583009}
   - component: {fileID: 7123814584152745241}
   m_Layer: 0
   m_Name: Enemy1
@@ -159,6 +159,20 @@ Transform:
   - {fileID: 9096094790115551717}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6792187716366230406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8350061717125815619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ba0aa63c53c35546b301d8a3d745d8c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy1
+  bullet: {fileID: 1416746891244853127, guid: 5e62179d24a05bf4190bef100c129f25, type: 3}
+  speed: 5
 --- !u!61 &9220750911194583009
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -205,20 +219,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.9, y: 1.2}
   m_EdgeRadius: 0
---- !u!114 &6792187716366230406
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8350061717125815619}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ba0aa63c53c35546b301d8a3d745d8c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy1
-  bulletSpeed: -5
-  lifetime: 10
 --- !u!50 &7123814584152745241
 Rigidbody2D:
   serializedVersion: 5
