@@ -1,0 +1,1367 @@
+fileFormatVersion: 2
+guid: 12aad08351b93e0468861dfb28292506
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6885199878576802135
+    second: Marisa Kirisame_0
+  - first:
+      213: -414688519351395464
+    second: Marisa Kirisame_1
+  - first:
+      213: 9029899771776487320
+    second: Marisa Kirisame_2
+  - first:
+      213: -5368654480878733860
+    second: Marisa Kirisame_3
+  - first:
+      213: 9200758754814505901
+    second: Marisa Kirisame_4
+  - first:
+      213: -3879880584396554149
+    second: Marisa Kirisame_5
+  - first:
+      213: -5639187476483797872
+    second: Marisa Kirisame_6
+  - first:
+      213: -2253466984571720613
+    second: Marisa Kirisame_7
+  - first:
+      213: 1575931268508692406
+    second: Marisa Kirisame_8
+  - first:
+      213: 5198821198858232501
+    second: Marisa Kirisame_9
+  - first:
+      213: -8182149664365351805
+    second: Marisa Kirisame_10
+  - first:
+      213: 8054430153133215020
+    second: Marisa Kirisame_11
+  - first:
+      213: -2333809972709444881
+    second: Marisa Kirisame_12
+  - first:
+      213: -1488106138195106263
+    second: Marisa Kirisame_13
+  - first:
+      213: 2250574498652892903
+    second: Marisa Kirisame_14
+  - first:
+      213: -8153873117886846031
+    second: Marisa Kirisame_15
+  - first:
+      213: 1529829553852215914
+    second: Marisa Kirisame_16
+  - first:
+      213: 3809995646518009813
+    second: Marisa Kirisame_17
+  - first:
+      213: 519369255967653530
+    second: Marisa Kirisame_18
+  - first:
+      213: 7640829767879386202
+    second: Marisa Kirisame_19
+  - first:
+      213: -6888160445642277601
+    second: Marisa Kirisame_20
+  - first:
+      213: -8767909975122853771
+    second: Marisa Kirisame_21
+  - first:
+      213: 1754055351281999504
+    second: Marisa Kirisame_22
+  - first:
+      213: 8848529112985153546
+    second: Marisa Kirisame_23
+  - first:
+      213: -5541457631022002285
+    second: Marisa Kirisame_24
+  - first:
+      213: 8496621743395992706
+    second: Marisa Kirisame_25
+  - first:
+      213: -7028520362863089598
+    second: Marisa Kirisame_26
+  - first:
+      213: -4160586814470589173
+    second: Marisa Kirisame_27
+  - first:
+      213: 7898861295491551196
+    second: Marisa Kirisame_28
+  - first:
+      213: -8195378449838938426
+    second: Marisa Kirisame_29
+  - first:
+      213: 5625652343383862647
+    second: Marisa Kirisame_30
+  - first:
+      213: -5639009138103049919
+    second: Marisa Kirisame_31
+  - first:
+      213: -2902027807294972859
+    second: Marisa Kirisame_32
+  - first:
+      213: 3848141370211684669
+    second: Marisa Kirisame_33
+  - first:
+      213: -8225631376746327636
+    second: Marisa Kirisame_34
+  - first:
+      213: -6690514202777588457
+    second: Marisa Kirisame_35
+  - first:
+      213: 2487616926588082513
+    second: Marisa Kirisame_36
+  - first:
+      213: 5422181145797344091
+    second: Marisa Kirisame_37
+  - first:
+      213: -6710321738733881997
+    second: Marisa Kirisame_38
+  - first:
+      213: 7080129850115850670
+    second: Marisa Kirisame_39
+  - first:
+      213: 7234573180075119509
+    second: Marisa Kirisame_40
+  - first:
+      213: -6792281346355432160
+    second: Marisa Kirisame_41
+  - first:
+      213: -1785809446814497748
+    second: Marisa Kirisame_42
+  - first:
+      213: 2716266295335454667
+    second: Marisa Kirisame_43
+  - first:
+      213: -3034890199511680281
+    second: Marisa Kirisame_44
+  - first:
+      213: 3150184500754397816
+    second: Marisa Kirisame_45
+  - first:
+      213: -1104802794243019264
+    second: Marisa Kirisame_46
+  - first:
+      213: 7118265469211336190
+    second: Marisa Kirisame_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Marisa Kirisame_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 209
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6fdd5903bd270a0800000000000000
+      internalID: -6885199878576802135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 209
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b90af1dfabe3af0800000000000000
+      internalID: -414688519351395464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 209
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f4e1efff5a05d70800000000000000
+      internalID: 9029899771776487320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_3
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 209
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5f969a135be75b0800000000000000
+      internalID: -5368654480878733860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_4
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 209
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3b8ccf659afaf70800000000000000
+      internalID: 9200758754814505901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_5
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 209
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50cb1c3a25e72ac0800000000000000
+      internalID: -3879880584396554149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_6
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 209
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c0a5a2ed49db1b0800000000000000
+      internalID: -5639187476483797872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_7
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 209
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c288787b31ab0e0800000000000000
+      internalID: -2253466984571720613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_8
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 126
+        width: 256
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf24e99325ded510800000000000000
+      internalID: 1575931268508692406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_9
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 161
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b227b8f55ce52840800000000000000
+      internalID: 5198821198858232501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_10
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 161
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ceb6c2b3a237e80800000000000000
+      internalID: -8182149664365351805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_11
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 162
+        width: 28
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d43b1dc8517cf60800000000000000
+      internalID: 8054430153133215020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_12
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 162
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2b363e134ac9fd0800000000000000
+      internalID: -2333809972709444881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_13
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 162
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9266dc40a5f295be0800000000000000
+      internalID: -1488106138195106263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_14
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 162
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee22cc1595ab3f10800000000000000
+      internalID: 2250574498652892903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_15
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 162
+        width: 30
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb6fb0b99f97de80800000000000000
+      internalID: -8153873117886846031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_16
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 162
+        width: 30
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a627144bfdb0b3510800000000000000
+      internalID: 1529829553852215914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_17
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 113
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df9d72bad2dfd430800000000000000
+      internalID: 3809995646518009813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_18
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ef539269b253700800000000000000
+      internalID: 519369255967653530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_19
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 113
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a546ea7e03ea90a60800000000000000
+      internalID: 7640829767879386202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_20
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 105
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d7899d1965860a0800000000000000
+      internalID: -6888160445642277601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_21
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 113
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570c23ef450225680800000000000000
+      internalID: -8767909975122853771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_22
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 113
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e59817c08a75810800000000000000
+      internalID: 1754055351281999504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_23
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 114
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00be24c85a4cca70800000000000000
+      internalID: 8848529112985153546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_24
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 96
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f4e0df4a9c813b0800000000000000
+      internalID: -5541457631022002285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_25
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 114
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2847af565701ae570800000000000000
+      internalID: 8496621743395992706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_26
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 114
+        width: 30
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24822faf7fda57e90800000000000000
+      internalID: -7028520362863089598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_27
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 113
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b057e420650a246c0800000000000000
+      internalID: -4160586814470589173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 43
+        width: 228
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf0bdf8f746e9d60800000000000000
+      internalID: 7898861295491551196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 97
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6657988ba244e80800000000000000
+      internalID: -8195378449838938426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_30
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 80
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d2d351005521e40800000000000000
+      internalID: 5625652343383862647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_31
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 80
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141af2ec0173eb1b0800000000000000
+      internalID: -5639009138103049919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_32
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 89
+        width: 33
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c90e9b51de9b7d0800000000000000
+      internalID: -2902027807294972859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_33
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 81
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31d3f81038576530800000000000000
+      internalID: 3848141370211684669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_34
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 96
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca15ab718dfa8dd80800000000000000
+      internalID: -8225631376746327636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_35
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 81
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d6cbac7c48623a0800000000000000
+      internalID: -6690514202777588457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_36
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159188e2a6ac58220800000000000000
+      internalID: 2487616926588082513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_37
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 81
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b321f26057f3b40800000000000000
+      internalID: 5422181145797344091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_38
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 81
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3757f227ee520e2a0800000000000000
+      internalID: -6710321738733881997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_39
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 81
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea18bc7269ca14260800000000000000
+      internalID: 7080129850115850670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_40
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 97
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59312f31afd566460800000000000000
+      internalID: 7234573180075119509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_41
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 97
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025f8ff3a18fcb1a0800000000000000
+      internalID: -6792281346355432160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_42
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 97
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24c51e05c78737e0800000000000000
+      internalID: -1785809446814497748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_43
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 81
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc706d0edcd12b520800000000000000
+      internalID: 2716266295335454667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_44
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 79
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eabacd6177e1e5d0800000000000000
+      internalID: -3034890199511680281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 258
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a3860fc14b7bb20800000000000000
+      internalID: 3150184500754397816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 258
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e294e46b3faa0f0800000000000000
+      internalID: -1104802794243019264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marisa Kirisame_47
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1
+        width: 258
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd5545eab829c260800000000000000
+      internalID: 7118265469211336190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Marisa Kirisame_0: -6885199878576802135
+      Marisa Kirisame_1: -414688519351395464
+      Marisa Kirisame_10: -8182149664365351805
+      Marisa Kirisame_11: 8054430153133215020
+      Marisa Kirisame_12: -2333809972709444881
+      Marisa Kirisame_13: -1488106138195106263
+      Marisa Kirisame_14: 2250574498652892903
+      Marisa Kirisame_15: -8153873117886846031
+      Marisa Kirisame_16: 1529829553852215914
+      Marisa Kirisame_17: 3809995646518009813
+      Marisa Kirisame_18: 519369255967653530
+      Marisa Kirisame_19: 7640829767879386202
+      Marisa Kirisame_2: 9029899771776487320
+      Marisa Kirisame_20: -6888160445642277601
+      Marisa Kirisame_21: -8767909975122853771
+      Marisa Kirisame_22: 1754055351281999504
+      Marisa Kirisame_23: 8848529112985153546
+      Marisa Kirisame_24: -5541457631022002285
+      Marisa Kirisame_25: 8496621743395992706
+      Marisa Kirisame_26: -7028520362863089598
+      Marisa Kirisame_27: -4160586814470589173
+      Marisa Kirisame_28: 7898861295491551196
+      Marisa Kirisame_29: -8195378449838938426
+      Marisa Kirisame_3: -5368654480878733860
+      Marisa Kirisame_30: 5625652343383862647
+      Marisa Kirisame_31: -5639009138103049919
+      Marisa Kirisame_32: -2902027807294972859
+      Marisa Kirisame_33: 3848141370211684669
+      Marisa Kirisame_34: -8225631376746327636
+      Marisa Kirisame_35: -6690514202777588457
+      Marisa Kirisame_36: 2487616926588082513
+      Marisa Kirisame_37: 5422181145797344091
+      Marisa Kirisame_38: -6710321738733881997
+      Marisa Kirisame_39: 7080129850115850670
+      Marisa Kirisame_4: 9200758754814505901
+      Marisa Kirisame_40: 7234573180075119509
+      Marisa Kirisame_41: -6792281346355432160
+      Marisa Kirisame_42: -1785809446814497748
+      Marisa Kirisame_43: 2716266295335454667
+      Marisa Kirisame_44: -3034890199511680281
+      Marisa Kirisame_45: 3150184500754397816
+      Marisa Kirisame_46: -1104802794243019264
+      Marisa Kirisame_47: 7118265469211336190
+      Marisa Kirisame_5: -3879880584396554149
+      Marisa Kirisame_6: -5639187476483797872
+      Marisa Kirisame_7: -2253466984571720613
+      Marisa Kirisame_8: 1575931268508692406
+      Marisa Kirisame_9: 5198821198858232501
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

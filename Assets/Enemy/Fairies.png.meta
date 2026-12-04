@@ -1,0 +1,1679 @@
+fileFormatVersion: 2
+guid: c19cd66f2859c1243a2d61116cccf3a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7428215207140593183
+    second: Fairies_0
+  - first:
+      213: 7092022272654744797
+    second: Fairies_1
+  - first:
+      213: -6384869719890568080
+    second: Fairies_2
+  - first:
+      213: 3932599309163634828
+    second: Fairies_3
+  - first:
+      213: -7327304649594125853
+    second: Fairies_4
+  - first:
+      213: -3705179677874878482
+    second: Fairies_5
+  - first:
+      213: -4287429219802737814
+    second: Fairies_6
+  - first:
+      213: -3273057243999948479
+    second: Fairies_7
+  - first:
+      213: 7218582118338525818
+    second: Fairies_8
+  - first:
+      213: -9145509852552336685
+    second: Fairies_9
+  - first:
+      213: -4763841169091593087
+    second: Fairies_10
+  - first:
+      213: 7503177644430313781
+    second: Fairies_11
+  - first:
+      213: -4525020689539245421
+    second: Fairies_12
+  - first:
+      213: -5005118367396019432
+    second: Fairies_13
+  - first:
+      213: 8289313873032425175
+    second: Fairies_14
+  - first:
+      213: 5393287762454634478
+    second: Fairies_15
+  - first:
+      213: -5986673390951987692
+    second: Fairies_16
+  - first:
+      213: 1242218337496220136
+    second: Fairies_17
+  - first:
+      213: -4240247827259706358
+    second: Fairies_18
+  - first:
+      213: -7082226187856037342
+    second: Fairies_19
+  - first:
+      213: 2209619644028782906
+    second: Fairies_20
+  - first:
+      213: -1740130607110543064
+    second: Fairies_21
+  - first:
+      213: -4492849139434586068
+    second: Fairies_22
+  - first:
+      213: -1540814943953795344
+    second: Fairies_23
+  - first:
+      213: -4516064560251349438
+    second: Fairies_24
+  - first:
+      213: 3922161444036656239
+    second: Fairies_25
+  - first:
+      213: -3414996592687122459
+    second: Fairies_26
+  - first:
+      213: 4300619919361160703
+    second: Fairies_27
+  - first:
+      213: -5843009817239210724
+    second: Fairies_28
+  - first:
+      213: 5074289250820221989
+    second: Fairies_29
+  - first:
+      213: 235051363552334801
+    second: Fairies_30
+  - first:
+      213: 5247381605698012827
+    second: Fairies_31
+  - first:
+      213: 2903452625995841740
+    second: Fairies_32
+  - first:
+      213: 5062704831543175278
+    second: Fairies_33
+  - first:
+      213: -7715735739578730492
+    second: Fairies_34
+  - first:
+      213: 1514339079536965472
+    second: Fairies_35
+  - first:
+      213: 5755655438636690253
+    second: Fairies_36
+  - first:
+      213: 8238158001625065926
+    second: Fairies_37
+  - first:
+      213: -6584265731513356130
+    second: Fairies_38
+  - first:
+      213: -7741760258992813472
+    second: Fairies_39
+  - first:
+      213: 2763992819022876546
+    second: Fairies_40
+  - first:
+      213: -8200864144857974113
+    second: Fairies_41
+  - first:
+      213: -6859910260209083924
+    second: Fairies_42
+  - first:
+      213: 3576425489455678345
+    second: Fairies_43
+  - first:
+      213: -8146840927929928051
+    second: Fairies_44
+  - first:
+      213: -5401373098095831420
+    second: Fairies_45
+  - first:
+      213: -7886289209928088033
+    second: Fairies_46
+  - first:
+      213: -1287294835780239248
+    second: Fairies_47
+  - first:
+      213: -5101017694145792516
+    second: Fairies_48
+  - first:
+      213: -4492310459569931171
+    second: Fairies_49
+  - first:
+      213: 7288291873630575983
+    second: Fairies_50
+  - first:
+      213: 7215440905450942834
+    second: Fairies_51
+  - first:
+      213: 6063451148278233471
+    second: Fairies_52
+  - first:
+      213: 2138218095372210757
+    second: Fairies_53
+  - first:
+      213: 2515127485690241378
+    second: Fairies_54
+  - first:
+      213: 3259075927315478256
+    second: Fairies_55
+  - first:
+      213: -7590573795648453973
+    second: Fairies_56
+  - first:
+      213: 393821249534925222
+    second: Fairies_57
+  - first:
+      213: 1671173826952850091
+    second: Fairies_58
+  - first:
+      213: -4638108292173754403
+    second: Fairies_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fairies_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 207
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e05c0ef52561760800000000000000
+      internalID: 7428215207140593183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 207
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc9ebc8eaceb6260800000000000000
+      internalID: 7092022272654744797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_2
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 207
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c56c871d26467a0800000000000000
+      internalID: -6384869719890568080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_3
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 205
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8025a26c36639630800000000000000
+      internalID: 3932599309163634828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_4
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 205
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1cfdf2e3f205a90800000000000000
+      internalID: -7327304649594125853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_5
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 205
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7854fb6be849cc0800000000000000
+      internalID: -3705179677874878482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 165
+        width: 52
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63170227ddff74c0800000000000000
+      internalID: -4287429219802737814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 180
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1413dd927c3c392d0800000000000000
+      internalID: -3273057243999948479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_8
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 180
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7afd81e03e8d2460800000000000000
+      internalID: 7218582118338525818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_9
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 179
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da68cc7e3f941180800000000000000
+      internalID: -9145509852552336685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_10
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 179
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cf9e552bf63edb0800000000000000
+      internalID: -4763841169091593087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_11
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 179
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539cbe66054a02860800000000000000
+      internalID: 7503177644430313781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 151
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a58be48a5e331c0800000000000000
+      internalID: -4525020689539245421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 151
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813c394fc5f3a8ab0800000000000000
+      internalID: -5005118367396019432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_14
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 151
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dea0d18c0f890370800000000000000
+      internalID: 8289313873032425175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_15
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 152
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefd19425aec8da40800000000000000
+      internalID: 5393287762454634478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_16
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 152
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416060a05401beca0800000000000000
+      internalID: -5986673390951987692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_17
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 152
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e140f31ffe3d3110800000000000000
+      internalID: 1242218337496220136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_18
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 151
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a043090211d9725c0800000000000000
+      internalID: -4240247827259706358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 151
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a3fdd2ec0e6bd90800000000000000
+      internalID: -7082226187856037342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_20
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 153
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a398f03fb552aae10800000000000000
+      internalID: 2209619644028782906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 122
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8292464be60d9d7e0800000000000000
+      internalID: -1740130607110543064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_22
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 124
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c200596038136a1c0800000000000000
+      internalID: -4492849139434586068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_23
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 126
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f64509d8fced9ae0800000000000000
+      internalID: -1540814943953795344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_24
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 126
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246dc77a537b351c0800000000000000
+      internalID: -4516064560251349438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_25
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 138
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cb9878d015e6630800000000000000
+      internalID: 3922161444036656239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_26
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 136
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7f6bf31be7b90d0800000000000000
+      internalID: -3414996592687122459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_27
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 138
+        width: 39
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5bd7fe70fdeab30800000000000000
+      internalID: 4300619919361160703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_28
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 74
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c153650678579eea0800000000000000
+      internalID: -5843009817239210724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_29
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 105
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ce8ba503f7b6640800000000000000
+      internalID: 5074289250820221989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_30
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 73
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3128448f1134300800000000000000
+      internalID: 235051363552334801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_31
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 73
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b968c80c4c172d840800000000000000
+      internalID: 5247381605698012827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_32
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 73
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc048aab7c22b4820800000000000000
+      internalID: 2903452625995841740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_33
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 96
+        width: 91
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68e8ce8837524640800000000000000
+      internalID: 5062704831543175278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_34
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 91
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408bf9d79333ce490800000000000000
+      internalID: -7715735739578730492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_35
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 89
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067fa499e53040510800000000000000
+      internalID: 1514339079536965472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_36
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 74
+        width: 95
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b2c7d602230ef40800000000000000
+      internalID: 5755655438636690253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_37
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 76
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9676a0e01d35270800000000000000
+      internalID: 8238158001625065926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_38
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 67
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e907e5eb33dff94a0800000000000000
+      internalID: -6584265731513356130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_39
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 67
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a4f72ef0ebf8490800000000000000
+      internalID: -7741760258992813472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_40
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 67
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fc69b13dcab5620800000000000000
+      internalID: 2763992819022876546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_41
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 67
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ab082a28da03e80800000000000000
+      internalID: -8200864144857974113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_42
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 52
+        width: 74
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce91e25b6f3bcc0a0800000000000000
+      internalID: -6859910260209083924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_43
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 25
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98388a0b80402a130800000000000000
+      internalID: 3576425489455678345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_44
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 22
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d867f11075b90fe80800000000000000
+      internalID: -8146840927929928051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_45
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 24
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48695a4f8c77a05b0800000000000000
+      internalID: -5401373098095831420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_46
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 55
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f168d363fb54e8290800000000000000
+      internalID: -7886289209928088033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_47
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 23
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070cf10da2c922ee0800000000000000
+      internalID: -1287294835780239248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_48
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 53
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5357bfe6b8539b0800000000000000
+      internalID: -5101017694145792516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_49
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 37
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cff84307b18a1c0800000000000000
+      internalID: -4492310459569931171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_50
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 31
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ddd1318d6352560800000000000000
+      internalID: 7288291873630575983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_51
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 29
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271f9334645622460800000000000000
+      internalID: 7215440905450942834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_52
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 28
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79fe0e91b4b52450800000000000000
+      internalID: 6063451148278233471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_53
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 28
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54219fa670a7cad10800000000000000
+      internalID: 2138218095372210757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_54
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 29
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261636d5f1787e220800000000000000
+      internalID: 2515127485690241378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_55
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 8
+        width: 61
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f67aafd9409a3d20800000000000000
+      internalID: 3259075927315478256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_56
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 15
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba24cf4795dd8a690800000000000000
+      internalID: -7590573795648453973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_57
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 15
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a997830752277500800000000000000
+      internalID: 393821249534925222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_58
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 15
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa6479cdb3313710800000000000000
+      internalID: 1671173826952850091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fairies_59
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 15
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf803ff41122afb0800000000000000
+      internalID: -4638108292173754403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fairies_0: 7428215207140593183
+      Fairies_1: 7092022272654744797
+      Fairies_10: -4763841169091593087
+      Fairies_11: 7503177644430313781
+      Fairies_12: -4525020689539245421
+      Fairies_13: -5005118367396019432
+      Fairies_14: 8289313873032425175
+      Fairies_15: 5393287762454634478
+      Fairies_16: -5986673390951987692
+      Fairies_17: 1242218337496220136
+      Fairies_18: -4240247827259706358
+      Fairies_19: -7082226187856037342
+      Fairies_2: -6384869719890568080
+      Fairies_20: 2209619644028782906
+      Fairies_21: -1740130607110543064
+      Fairies_22: -4492849139434586068
+      Fairies_23: -1540814943953795344
+      Fairies_24: -4516064560251349438
+      Fairies_25: 3922161444036656239
+      Fairies_26: -3414996592687122459
+      Fairies_27: 4300619919361160703
+      Fairies_28: -5843009817239210724
+      Fairies_29: 5074289250820221989
+      Fairies_3: 3932599309163634828
+      Fairies_30: 235051363552334801
+      Fairies_31: 5247381605698012827
+      Fairies_32: 2903452625995841740
+      Fairies_33: 5062704831543175278
+      Fairies_34: -7715735739578730492
+      Fairies_35: 1514339079536965472
+      Fairies_36: 5755655438636690253
+      Fairies_37: 8238158001625065926
+      Fairies_38: -6584265731513356130
+      Fairies_39: -7741760258992813472
+      Fairies_4: -7327304649594125853
+      Fairies_40: 2763992819022876546
+      Fairies_41: -8200864144857974113
+      Fairies_42: -6859910260209083924
+      Fairies_43: 3576425489455678345
+      Fairies_44: -8146840927929928051
+      Fairies_45: -5401373098095831420
+      Fairies_46: -7886289209928088033
+      Fairies_47: -1287294835780239248
+      Fairies_48: -5101017694145792516
+      Fairies_49: -4492310459569931171
+      Fairies_5: -3705179677874878482
+      Fairies_50: 7288291873630575983
+      Fairies_51: 7215440905450942834
+      Fairies_52: 6063451148278233471
+      Fairies_53: 2138218095372210757
+      Fairies_54: 2515127485690241378
+      Fairies_55: 3259075927315478256
+      Fairies_56: -7590573795648453973
+      Fairies_57: 393821249534925222
+      Fairies_58: 1671173826952850091
+      Fairies_59: -4638108292173754403
+      Fairies_6: -4287429219802737814
+      Fairies_7: -3273057243999948479
+      Fairies_8: 7218582118338525818
+      Fairies_9: -9145509852552336685
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
