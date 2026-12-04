@@ -34,12 +34,21 @@ public class TwinBee : MonoBehaviour {
 
     // Update is called once per frame
     void Update() {
-        transform.position += 10f * Time.deltaTime * (Vector3)rawMovement;
+        Vector3 newPosition = transform.position + (10f * Time.deltaTime * (Vector3)rawMovement);
+        if (!IsOutsideCamera(newPosition)) {
+            transform.position = newPosition;
+        }
 
         if (mustShoot) {
             Instantiate(shootPrefab, shootPosition.position, Quaternion.identity);
             mustShoot = false;
         }
+    }
+
+    private bool IsOutsideCamera(Vector3 position) {
+        Vector3 viewPos = Camera.main.WorldToViewportPoint(position);
+
+        return viewPos.x < 0 || viewPos.x > 1 || viewPos.y < 0 || viewPos.y > 1;
     }
 
     private void OnDisable() {

@@ -393,8 +393,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 478c9405c5109aa4e9d523db32d7e418, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
-  enemyPrefab: {fileID: 8350061717125815619, guid: 6df23a2337b31464dac5aea454a8aa70, type: 3}
-  spawnTime: 1
+  enemies:
+  - {fileID: 8350061717125815619, guid: 6df23a2337b31464dac5aea454a8aa70, type: 3}
+  enemySetSize: 2
   topLeft: {fileID: 1496235030}
   bottomRight: {fileID: 1674272986}
 --- !u!4 &846312152
@@ -425,6 +426,7 @@ GameObject:
   - component: {fileID: 858686435}
   - component: {fileID: 858686434}
   - component: {fileID: 858686436}
+  - component: {fileID: 858686437}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -525,6 +527,22 @@ MonoBehaviour:
   move: {fileID: 4706672632915280528, guid: 98bbe47207e475d45a8abfe547b3400f, type: 3}
   shoot: {fileID: 1581700406572852830, guid: 98bbe47207e475d45a8abfe547b3400f, type: 3}
   bomb: {fileID: 8074026433929680465, guid: 98bbe47207e475d45a8abfe547b3400f, type: 3}
+--- !u!114 &858686437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 858686433}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a60c5bce7d44d7742bc75d599a494498, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameState
+  playerHealth: 3
+  score: 0
+  isGamePaused: 0
+  enemiesOnScreen: 0
 --- !u!1 &1264264595
 GameObject:
   m_ObjectHideFlags: 0
