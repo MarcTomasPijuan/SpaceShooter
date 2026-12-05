@@ -15,6 +15,7 @@ public class Player : MonoBehaviour {
     [SerializeField] InputActionReference move;
     [SerializeField] InputActionReference shoot;
     [SerializeField] InputActionReference bomb;
+    [SerializeField] InputActionReference pause;
 
     [Header("Mana")]
     [SerializeField] float rechargeRate;
@@ -30,16 +31,21 @@ public class Player : MonoBehaviour {
     private Color originalColor;
     private Coroutine flashCoroutine;
 
+    private bool paused;
+
     private void OnEnable() {
         move.action.Enable();
         shoot.action.Enable();
         bomb.action.Enable();
+        pause.action.Enable();
 
         move.action.started += OnMove;
         move.action.performed += OnMove;
         move.action.canceled += OnMove;
 
         shoot.action.started += OnShoot;
+
+        pause.action.started += OnPause;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -73,12 +79,15 @@ public class Player : MonoBehaviour {
         move.action.Disable();
         shoot.action.Disable();
         bomb.action.Disable();
+        pause.action.Disable();
 
         move.action.started -= OnMove;
         move.action.performed -= OnMove;
         move.action.canceled -= OnMove;
 
         shoot.action.started -= OnShoot;
+
+        pause.action.started -= OnPause;
     }
 
     private void OnMove(InputAction.CallbackContext context) {
@@ -89,6 +98,16 @@ public class Player : MonoBehaviour {
             GameState.Instance.playerMana -= 20;
             AudioSource.PlayClipAtPoint(shootSound, transform.position);
             Instantiate(shootPrefab, shootPosition.position, Quaternion.identity);
+        }
+    }
+    private void OnPause(InputAction.CallbackContext context) {
+        if (paused) {
+            Time.timeScale = 1f;
+            paused = false;
+        }
+        else {
+            Time.timeScale = 0f;
+            paused = true;
         }
     }
 
