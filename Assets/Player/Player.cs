@@ -18,8 +18,9 @@ public class Player : MonoBehaviour {
     [Header("Mana")]
     [SerializeField] float rechargeRate;
 
-    [Header("OnHit")]
+    [Header("OnDamage")]
     [SerializeField] AudioClip hurtSound;
+    [SerializeField] AudioClip dyingSound;
 
     private Vector2 rawMovement;
 
@@ -94,41 +95,44 @@ public class Player : MonoBehaviour {
 
         if (collision.CompareTag("EnemyBullet")) {
             Debug.Log("Damage");
-            Destroy(collision.gameObject);
-            AudioSource.PlayClipAtPoint(hurtSound, transform.position);
-            Flash();
             GameState.Instance.playerHealth -= 30;
             if (GameState.Instance.playerHealth < 0) {
-                SceneManager.LoadScene("GameOver");
+                StartCoroutine(DieSequence());
+            }
+            else {
+                Destroy(collision.gameObject);
+                AudioSource.PlayClipAtPoint(hurtSound, transform.position);
+                Flash(3);
             }
         }
     }
 
-    public void Flash() {
+    private IEnumerator DieSequence() {
+        AudioSource.PlayClipAtPoint(dyingSound, transform.position);
+        Flash(60);
+        Time.timeScale = 0f;
+        yield return new WaitForSecondsRealtime(6f);
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("GameOver");
+    }
+
+    public void Flash(int times) {
         if (flashCoroutine != null) {
             StopCoroutine(flashCoroutine);
         }
 
-        flashCoroutine = StartCoroutine(FlashEffect());
+        flashCoroutine = StartCoroutine(FlashEffect(times));
     }
 
-    IEnumerator FlashEffect() {
-        spriteRenderer.color = Color.red;
-        yield return new WaitForSeconds(0.1f);
+    IEnumerator FlashEffect(int times) {
+        for (int i = 0; i < times; i++) {
+            spriteRenderer.color = Color.red;
+            yield return new WaitForSecondsRealtime(0.1f);
 
-        spriteRenderer.color = originalColor;
-        yield return new WaitForSeconds(0.1f);
+            spriteRenderer.color = originalColor;
+            yield return new WaitForSecondsRealtime(0.1f);
+        }
 
-        spriteRenderer.color = Color.red;
-        yield return new WaitForSeconds(0.1f);
-
-        spriteRenderer.color = originalColor;
-        yield return new WaitForSeconds(0.1f);
-
-        spriteRenderer.color = Color.red;
-        yield return new WaitForSeconds(0.1f);
-
-        spriteRenderer.color = originalColor;
         flashCoroutine = null;
     }
 }
