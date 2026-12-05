@@ -969,6 +969,7 @@ MonoBehaviour:
   shoot: {fileID: 1581700406572852830, guid: 98bbe47207e475d45a8abfe547b3400f, type: 3}
   bomb: {fileID: 8074026433929680465, guid: 98bbe47207e475d45a8abfe547b3400f, type: 3}
   rechargeRate: 20
+  hurtSound: {fileID: 8300000, guid: 348d791fa1701fe4abf8d94c4917cd43, type: 3}
 --- !u!61 &858686438
 BoxCollider2D:
   m_ObjectHideFlags: 0

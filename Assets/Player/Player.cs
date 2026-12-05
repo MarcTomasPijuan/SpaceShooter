@@ -18,7 +18,15 @@ public class Player : MonoBehaviour {
     [Header("Mana")]
     [SerializeField] float rechargeRate;
 
+    [Header("OnHit")]
+    [SerializeField] AudioClip hurtSound;
+
     private Vector2 rawMovement;
+
+    // Used for flash effect
+    private SpriteRenderer spriteRenderer;
+    private Color originalColor;
+    private Coroutine flashCoroutine;
 
     private void OnEnable() {
         move.action.Enable();
@@ -35,6 +43,8 @@ public class Player : MonoBehaviour {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         StartCoroutine(FillMana());
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        originalColor = spriteRenderer.color;
     }
     // Update is called once per frame
     void Update() {
@@ -84,10 +94,41 @@ public class Player : MonoBehaviour {
 
         if (collision.CompareTag("EnemyBullet")) {
             Debug.Log("Damage");
+            Destroy(collision.gameObject);
+            AudioSource.PlayClipAtPoint(hurtSound, transform.position);
+            Flash();
             GameState.Instance.playerHealth -= 30;
             if (GameState.Instance.playerHealth < 0) {
                 SceneManager.LoadScene("GameOver");
             }
         }
+    }
+
+    public void Flash() {
+        if (flashCoroutine != null) {
+            StopCoroutine(flashCoroutine);
+        }
+
+        flashCoroutine = StartCoroutine(FlashEffect());
+    }
+
+    IEnumerator FlashEffect() {
+        spriteRenderer.color = Color.red;
+        yield return new WaitForSeconds(0.1f);
+
+        spriteRenderer.color = originalColor;
+        yield return new WaitForSeconds(0.1f);
+
+        spriteRenderer.color = Color.red;
+        yield return new WaitForSeconds(0.1f);
+
+        spriteRenderer.color = originalColor;
+        yield return new WaitForSeconds(0.1f);
+
+        spriteRenderer.color = Color.red;
+        yield return new WaitForSeconds(0.1f);
+
+        spriteRenderer.color = originalColor;
+        flashCoroutine = null;
     }
 }
