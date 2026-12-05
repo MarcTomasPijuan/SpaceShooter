@@ -9,9 +9,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4514082450925027220}
+  - component: {fileID: 623774119601273365}
   - component: {fileID: 2015352252878777735}
   - component: {fileID: 3863947045150564020}
-  - component: {fileID: 623774119601273365}
   m_Layer: 0
   m_Name: EnemyBulletSemiRight
   m_TagString: EnemyBullet
@@ -35,6 +35,20 @@ Transform:
   - {fileID: 4185285392768687147}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &623774119601273365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1416746891244853127}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88bc78585dff1d04a90e5546c7accfc2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyBulletSemiRight
+  bulletSpeed: 5
+  lifetime: 3
 --- !u!58 &2015352252878777735
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -98,20 +112,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &623774119601273365
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1416746891244853127}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 88bc78585dff1d04a90e5546c7accfc2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyBulletSemiRight
-  bulletSpeed: 5
-  lifetime: 10
 --- !u!1 &2729793431225084760
 GameObject:
   m_ObjectHideFlags: 0

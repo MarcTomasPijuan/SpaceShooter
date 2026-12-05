@@ -8,6 +8,7 @@ public class Player : MonoBehaviour {
     [Header("Shoot")]
     [SerializeField] GameObject shootPrefab;
     [SerializeField] Transform shootPosition;
+    [SerializeField] AudioClip shootSound;
 
     [Header("Input Actions")]
     [SerializeField] InputActionReference move;
@@ -74,6 +75,7 @@ public class Player : MonoBehaviour {
     private void OnShoot(InputAction.CallbackContext context) {
         if (GameState.Instance.playerMana > 20) {
             GameState.Instance.playerMana -= 20;
+            AudioSource.PlayClipAtPoint(shootSound, transform.position);
             Instantiate(shootPrefab, shootPosition.position, Quaternion.identity);
         }
     }

@@ -48,7 +48,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBullet2
   bulletSpeed: 5
-  lifetime: 10
+  lifetime: 4
 --- !u!58 &2015352252878777735
 CircleCollider2D:
   m_ObjectHideFlags: 0

@@ -175,6 +175,7 @@ MonoBehaviour:
   - {fileID: 1416746891244853127, guid: 858a4630f9ee75a44bd3722de0272ab1, type: 3}
   - {fileID: 1416746891244853127, guid: c5940f33245b3bf478648e435c791ae3, type: 3}
   explosionPrefab: {fileID: 3536024446183549799, guid: d396da2f2bfaca34d8d6d1160918a0f7, type: 3}
+  explosionAudio: {fileID: 8300000, guid: f20f37a5610bad548b3520f2475baa6e, type: 3}
   speed: 5
 --- !u!61 &9220750911194583009
 BoxCollider2D:
