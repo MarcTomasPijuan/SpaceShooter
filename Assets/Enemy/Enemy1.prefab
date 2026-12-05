@@ -173,6 +173,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy1
   bullets:
   - {fileID: 1416746891244853127, guid: 5e62179d24a05bf4190bef100c129f25, type: 3}
+  explosionPrefab: {fileID: 3536024446183549799, guid: d396da2f2bfaca34d8d6d1160918a0f7, type: 3}
   speed: 5
 --- !u!61 &9220750911194583009
 BoxCollider2D:

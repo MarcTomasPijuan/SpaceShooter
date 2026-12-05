@@ -133,9 +133,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8531143930881246784}
+  - component: {fileID: 8469147270481748846}
   - component: {fileID: 9220750911194583009}
   - component: {fileID: 7123814584152745241}
-  - component: {fileID: 8469147270481748846}
   m_Layer: 0
   m_Name: Enemy3
   m_TagString: Untagged
@@ -159,6 +159,23 @@ Transform:
   - {fileID: 9096094790115551717}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8469147270481748846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8350061717125815619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53ab22e61a8c97e40ac90e3787a9492b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy3
+  bullets:
+  - {fileID: 1416746891244853127, guid: 0e062c221bcf32e46bab9c355e08cac2, type: 3}
+  - {fileID: 1416746891244853127, guid: 237b7aaf9a588c04ea69cd20efad3b99, type: 3}
+  explosionPrefab: {fileID: 3536024446183549799, guid: d396da2f2bfaca34d8d6d1160918a0f7, type: 3}
+  speed: 5
 --- !u!61 &9220750911194583009
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -232,19 +249,3 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &8469147270481748846
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8350061717125815619}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 53ab22e61a8c97e40ac90e3787a9492b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy3
-  bullets:
-  - {fileID: 1416746891244853127, guid: 0e062c221bcf32e46bab9c355e08cac2, type: 3}
-  - {fileID: 1416746891244853127, guid: 237b7aaf9a588c04ea69cd20efad3b99, type: 3}
-  speed: 5

@@ -3,6 +3,7 @@ using UnityEngine;
 public abstract class EnemyBase : MonoBehaviour {
 
     [SerializeField] protected GameObject[] bullets;
+    [SerializeField] private GameObject explosionPrefab;
     [SerializeField] protected float speed = 5f;
 
     protected bool hasExecutedIntro = false;
@@ -42,7 +43,7 @@ public abstract class EnemyBase : MonoBehaviour {
 
         if (collision.CompareTag("PlayerBullet")) {
             Debug.Log("Hit");
-
+            Instantiate(explosionPrefab, transform.position, Quaternion.identity);
             GameState.Instance.EnemyKilled();
             Destroy(collision.gameObject);
             Destroy(gameObject);
