@@ -964,6 +964,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a60c5bce7d44d7742bc75d599a494498, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameState
+  winSound: {fileID: 8300000, guid: 8b2688eb66c45c24fa8b34ccf8364f7f, type: 3}
+  wavesToWin: 5
   playerHealth: 100
   playerMana: 100
   wave: 1

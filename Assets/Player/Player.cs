@@ -14,7 +14,6 @@ public class Player : MonoBehaviour {
     [Header("Input Actions")]
     [SerializeField] InputActionReference move;
     [SerializeField] InputActionReference shoot;
-    [SerializeField] InputActionReference bomb;
     [SerializeField] InputActionReference pause;
 
     [Header("Mana")]
@@ -36,7 +35,6 @@ public class Player : MonoBehaviour {
     private void OnEnable() {
         move.action.Enable();
         shoot.action.Enable();
-        bomb.action.Enable();
         pause.action.Enable();
 
         move.action.started += OnMove;
@@ -78,7 +76,6 @@ public class Player : MonoBehaviour {
     private void OnDisable() {
         move.action.Disable();
         shoot.action.Disable();
-        bomb.action.Disable();
         pause.action.Disable();
 
         move.action.started -= OnMove;

@@ -156,7 +156,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -170}
+  m_AnchoredPosition: {x: 0, y: -237}
   m_SizeDelta: {x: 105.7658, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &244028936
@@ -643,7 +643,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Help Marisa Kirisame clear 5 waves of enemies
+  m_text: 'Help Marisa Kirisame clear 5 waves of enemies
+
+
+    - Move with WASD
+
+    - Shoot with left click'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -752,6 +757,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a60c5bce7d44d7742bc75d599a494498, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameState
+  winSound: {fileID: 8300000, guid: 8b2688eb66c45c24fa8b34ccf8364f7f, type: 3}
   wavesToWin: 5
   playerHealth: 100
   playerMana: 100

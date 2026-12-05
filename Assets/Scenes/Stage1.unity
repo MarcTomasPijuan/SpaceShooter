@@ -1029,7 +1029,7 @@ MonoBehaviour:
   shootSound: {fileID: 8300000, guid: 44f8e42e182598b4583ba51963d06606, type: 3}
   move: {fileID: 4706672632915280528, guid: 98bbe47207e475d45a8abfe547b3400f, type: 3}
   shoot: {fileID: 1581700406572852830, guid: 98bbe47207e475d45a8abfe547b3400f, type: 3}
-  bomb: {fileID: 8074026433929680465, guid: 98bbe47207e475d45a8abfe547b3400f, type: 3}
+  pause: {fileID: -7828010144185638085, guid: 98bbe47207e475d45a8abfe547b3400f, type: 3}
   rechargeRate: 20
   hurtSound: {fileID: 8300000, guid: 348d791fa1701fe4abf8d94c4917cd43, type: 3}
   dyingSound: {fileID: 8300000, guid: 1a1ed0d4b756e6249adfca1554ace91a, type: 3}
@@ -1409,7 +1409,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1395184118}
-  - component: {fileID: 1395184117}
+  - component: {fileID: 1395184119}
   m_Layer: 0
   m_Name: GameState
   m_TagString: Untagged
@@ -1417,24 +1417,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1395184117
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1395184116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a60c5bce7d44d7742bc75d599a494498, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GameState
-  wavesToWin: 5
-  playerHealth: 100
-  playerMana: 100
-  wave: 1
-  isGamePaused: 0
-  enemiesOnScreen: 0
 --- !u!4 &1395184118
 Transform:
   m_ObjectHideFlags: 0
@@ -1450,6 +1432,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1395184119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1395184116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a60c5bce7d44d7742bc75d599a494498, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameState
+  winSound: {fileID: 8300000, guid: 8b2688eb66c45c24fa8b34ccf8364f7f, type: 3}
+  wavesToWin: 5
+  playerHealth: 100
+  playerMana: 100
+  wave: 1
+  isGamePaused: 0
+  enemiesOnScreen: 0
 --- !u!1 &1452546373
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,6 +1,10 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 public class GameState : MonoBehaviour {
+
+    [SerializeField] AudioClip winSound;
+
     [SerializeField] int wavesToWin = 5;
 
     public static GameState Instance { get; private set; }
@@ -29,9 +33,21 @@ public class GameState : MonoBehaviour {
         if (enemiesOnScreen <= 0) {
             GameState.Instance.wave += 1;
             if (wave > wavesToWin) {
-                SceneManager.LoadScene("GameWon");
+                StartCoroutine(WinSequence());
             }
         }
+    }
+
+    private IEnumerator WinSequence() {
+        AudioSource[] audioSources = FindObjectsByType<AudioSource>();
+        foreach (AudioSource audio in audioSources) {
+            audio.Stop();
+        }
+        AudioSource.PlayClipAtPoint(winSound, transform.position);
+        Time.timeScale = 0f;
+        yield return new WaitForSecondsRealtime(6f);
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("GameWon");
     }
 
     public void ResetGame() {
