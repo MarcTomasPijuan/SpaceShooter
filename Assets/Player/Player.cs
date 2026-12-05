@@ -109,9 +109,9 @@ public class Player : MonoBehaviour {
 
     private IEnumerator DieSequence() {
         AudioSource.PlayClipAtPoint(dyingSound, transform.position);
-        Flash(60);
+        Flash(20);
         Time.timeScale = 0f;
-        yield return new WaitForSecondsRealtime(6f);
+        yield return new WaitForSecondsRealtime(2f);
         Time.timeScale = 1f;
         SceneManager.LoadScene("GameOver");
     }
