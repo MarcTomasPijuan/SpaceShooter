@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -104,6 +105,18 @@ public class Player : MonoBehaviour {
                 AudioSource.PlayClipAtPoint(hurtSound, transform.position);
                 Flash(3);
             }
+        }
+
+        if (collision.CompareTag("PowerUpHp")) {
+            Debug.Log("hp");
+            GameState.Instance.playerHealth = Math.Min(GameState.Instance.playerHealth + 50, 100);
+            Destroy(collision.gameObject);
+        }
+
+        if (collision.CompareTag("PowerUpMana")) {
+            Debug.Log("mana");
+            GameState.Instance.playerMana = 100;
+            Destroy(collision.gameObject);
         }
     }
 
