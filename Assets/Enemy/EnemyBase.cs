@@ -2,7 +2,7 @@ using UnityEngine;
 
 public abstract class EnemyBase : MonoBehaviour {
 
-    [SerializeField] protected GameObject bullet;
+    [SerializeField] protected GameObject[] bullets;
     [SerializeField] protected float speed = 5f;
 
     protected bool hasExecutedIntro = false;

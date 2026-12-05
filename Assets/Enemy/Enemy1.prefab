@@ -81,7 +81,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -1540814943953795344, guid: c19cd66f2859c1243a2d61116cccf3a3, type: 3}
+  m_Sprite: {fileID: -4516064560251349438, guid: c19cd66f2859c1243a2d61116cccf3a3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -171,7 +171,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ba0aa63c53c35546b301d8a3d745d8c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy1
-  bullet: {fileID: 1416746891244853127, guid: 5e62179d24a05bf4190bef100c129f25, type: 3}
+  bullets:
+  - {fileID: 1416746891244853127, guid: 5e62179d24a05bf4190bef100c129f25, type: 3}
   speed: 5
 --- !u!61 &9220750911194583009
 BoxCollider2D:
@@ -217,7 +218,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.9, y: 1.2}
+  m_Size: {x: 1.2, y: 1.2}
   m_EdgeRadius: 0
 --- !u!50 &7123814584152745241
 Rigidbody2D:

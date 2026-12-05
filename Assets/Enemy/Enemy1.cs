@@ -17,7 +17,9 @@ public class Enemy1 : EnemyBase {
     IEnumerator Shoot() {
         while (true) {
             if (hasExecutedIntro) {
-                Instantiate(bullet, transform.position, Quaternion.identity);
+                foreach (var bullet in bullets) {
+                    Instantiate(bullet, transform.position, Quaternion.identity);
+                }
             }
 
             yield return new WaitForSeconds(1);

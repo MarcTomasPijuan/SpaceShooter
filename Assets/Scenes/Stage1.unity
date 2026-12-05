@@ -595,7 +595,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   enemies:
   - {fileID: 8350061717125815619, guid: 6df23a2337b31464dac5aea454a8aa70, type: 3}
-  enemySetSize: 3
+  - {fileID: 8350061717125815619, guid: 76e6f76610fb58a47a8c2a7d962f6d4f, type: 3}
+  - {fileID: 8350061717125815619, guid: ac47faa320ce9d340bdf82b4a387179c, type: 3}
+  enemySetSize: 4
   topLeft: {fileID: 1496235030}
   bottomRight: {fileID: 1674272986}
 --- !u!4 &846312152
@@ -1075,7 +1077,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a60c5bce7d44d7742bc75d599a494498, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameState
-  wavesToWin: 3
+  wavesToWin: 5
   playerHealth: 100
   playerMana: 100
   wave: 1
